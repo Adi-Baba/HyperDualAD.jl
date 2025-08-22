@@ -1,0 +1,18 @@
+# Julia
+*.jl.cov
+*.jl.mem
+*.jl.info
+*.jl.gcda
+*.jl.gcno
+*.jl.cov.info
+
+# Environments
+/Manifest.toml
+/LocalPreferences.toml
+
+# Build artifacts
+/build/
+/doc/build/
+
+# Other
+.DS_Store
